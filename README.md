@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Sewmini Jayamali 👋
+# Hi, I'm Sewmini Samarasinghe 👋
 
 ### Software Engineering Undergraduate | Full-Stack Developer
 
