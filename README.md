@@ -60,36 +60,6 @@ Third-year BICT undergraduate at the **University of Sri Jayewardenepura**, spec
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=fff)
 ![Vercel](https://img.shields.io/badge/Vercel-000?style=flat-square&logo=vercel&logoColor=fff)
 
-## Featured Projects
-
-### [Lavendro — Event Planning Platform](https://github.com/sewmijayamali-star/lavendro-event-planning)
-A web platform for event planning, with role-based access, event packages, booking workflows, and dashboards.  
-**Tech:** React, Node.js, Express.js, MongoDB, Supabase
-
-### [FurniLK — Furniture E-commerce Platform](https://github.com/sewmijayamali-star/FurniLk)
-An e-commerce application with product browsing, cart and checkout workflows, order management, and admin features.  
-**Tech:** React, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, PayHere
-
-### [ZeRo — Virtual Try-On Application (Backend)](https://github.com/sewmijayamali-star/VirtualTryOn-Backend)
-Backend development for a virtual try-on application, including user authentication, product APIs, and digital-model photo management.  
-**Tech:** Kotlin, Ktor, PostgreSQL, Exposed, Supabase
-
-### [Life Planner — Mobile Task Management App](https://github.com/sewmijayamali-star/life-planner-mobile)
-A mobile productivity app with task management, weekly planning, monthly calendar navigation, and special-day management.  
-**Tech:** React Native, Expo, TypeScript, Axios, AsyncStorage
-
-### [BusLK — Online Bus Reservation System](https://github.com/sewmijayamali-star/BusLK-project)
-A team-developed bus reservation system. Contributed across the frontend and backend, including application features and API/database integration.  
-**Tech:** Next.js, React, TypeScript, Node.js, Express.js, MongoDB
-
-## Development Practices
-
-- Building and integrating REST APIs.
-- Working with relational and NoSQL databases.
-- Using Git and GitHub for version control and collaboration.
-- Testing API requests and responses with Postman.
-- Developing and deploying web application components.
-- Exploring AI-assisted development tools and AI integration.
 
 ## Connect With Me
 
